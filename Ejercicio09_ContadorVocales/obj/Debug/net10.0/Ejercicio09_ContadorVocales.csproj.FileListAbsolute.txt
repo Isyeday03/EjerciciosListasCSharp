@@ -1,0 +1,14 @@
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio09_ContadorVocales\bin\Debug\net10.0\Ejercicio09_ContadorVocales.exe
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio09_ContadorVocales\bin\Debug\net10.0\Ejercicio09_ContadorVocales.deps.json
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio09_ContadorVocales\bin\Debug\net10.0\Ejercicio09_ContadorVocales.runtimeconfig.json
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio09_ContadorVocales\bin\Debug\net10.0\Ejercicio09_ContadorVocales.dll
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio09_ContadorVocales\bin\Debug\net10.0\Ejercicio09_ContadorVocales.pdb
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio09_ContadorVocales\obj\Debug\net10.0\Ejercicio09_ContadorVocales.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio09_ContadorVocales\obj\Debug\net10.0\Ejercicio09_ContadorVocales.AssemblyInfoInputs.cache
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio09_ContadorVocales\obj\Debug\net10.0\Ejercicio09_ContadorVocales.AssemblyInfo.cs
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio09_ContadorVocales\obj\Debug\net10.0\Ejercicio09_ContadorVocales.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio09_ContadorVocales\obj\Debug\net10.0\Ejercicio09_ContadorVocales.dll
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio09_ContadorVocales\obj\Debug\net10.0\refint\Ejercicio09_ContadorVocales.dll
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio09_ContadorVocales\obj\Debug\net10.0\Ejercicio09_ContadorVocales.pdb
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio09_ContadorVocales\obj\Debug\net10.0\Ejercicio09_ContadorVocales.genruntimeconfig.cache
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio09_ContadorVocales\obj\Debug\net10.0\ref\Ejercicio09_ContadorVocales.dll

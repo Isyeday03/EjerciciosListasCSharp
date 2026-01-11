@@ -1,0 +1,14 @@
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio04_Loteria\bin\Debug\net10.0\Ejercicio04_Loteria.exe
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio04_Loteria\bin\Debug\net10.0\Ejercicio04_Loteria.deps.json
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio04_Loteria\bin\Debug\net10.0\Ejercicio04_Loteria.runtimeconfig.json
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio04_Loteria\bin\Debug\net10.0\Ejercicio04_Loteria.dll
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio04_Loteria\bin\Debug\net10.0\Ejercicio04_Loteria.pdb
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio04_Loteria\obj\Debug\net10.0\Ejercicio04_Loteria.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio04_Loteria\obj\Debug\net10.0\Ejercicio04_Loteria.AssemblyInfoInputs.cache
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio04_Loteria\obj\Debug\net10.0\Ejercicio04_Loteria.AssemblyInfo.cs
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio04_Loteria\obj\Debug\net10.0\Ejercicio04_Loteria.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio04_Loteria\obj\Debug\net10.0\Ejercicio04_Loteria.dll
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio04_Loteria\obj\Debug\net10.0\refint\Ejercicio04_Loteria.dll
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio04_Loteria\obj\Debug\net10.0\Ejercicio04_Loteria.pdb
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio04_Loteria\obj\Debug\net10.0\Ejercicio04_Loteria.genruntimeconfig.cache
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio04_Loteria\obj\Debug\net10.0\ref\Ejercicio04_Loteria.dll

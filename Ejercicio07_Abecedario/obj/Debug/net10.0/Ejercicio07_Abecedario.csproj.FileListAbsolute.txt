@@ -1,0 +1,14 @@
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio07_Abecedario\obj\Debug\net10.0\Ejercicio07_Abecedario.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio07_Abecedario\obj\Debug\net10.0\Ejercicio07_Abecedario.AssemblyInfoInputs.cache
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio07_Abecedario\obj\Debug\net10.0\Ejercicio07_Abecedario.AssemblyInfo.cs
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio07_Abecedario\obj\Debug\net10.0\Ejercicio07_Abecedario.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio07_Abecedario\bin\Debug\net10.0\Ejercicio07_Abecedario.exe
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio07_Abecedario\bin\Debug\net10.0\Ejercicio07_Abecedario.deps.json
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio07_Abecedario\bin\Debug\net10.0\Ejercicio07_Abecedario.runtimeconfig.json
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio07_Abecedario\bin\Debug\net10.0\Ejercicio07_Abecedario.dll
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio07_Abecedario\bin\Debug\net10.0\Ejercicio07_Abecedario.pdb
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio07_Abecedario\obj\Debug\net10.0\Ejercicio07_Abecedario.dll
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio07_Abecedario\obj\Debug\net10.0\refint\Ejercicio07_Abecedario.dll
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio07_Abecedario\obj\Debug\net10.0\Ejercicio07_Abecedario.pdb
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio07_Abecedario\obj\Debug\net10.0\Ejercicio07_Abecedario.genruntimeconfig.cache
+C:\Users\USUARIO\Documents\proyecto c#\EjerciciosListasCSharp\Ejercicio07_Abecedario\obj\Debug\net10.0\ref\Ejercicio07_Abecedario.dll
